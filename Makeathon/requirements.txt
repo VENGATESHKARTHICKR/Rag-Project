@@ -1,0 +1,11 @@
+faiss-cpu
+sentence-transformers
+PyMuPDF
+pytesseract
+Pillow
+openai-whisper
+gradio
+langdetect
+requests
+langchain-text-splitters
+open-clip-torch
